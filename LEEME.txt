@@ -1,0 +1,43 @@
+INVITACION XV - ELUNEY  (proyecto estático HTML + CSS + JS)
+==========================================================
+
+LINKS (una vez desplegado en Netlify, con tu dirección, por ejemplo https://eluney15.netlify.app):
+  Adultos  ($35.000):  https://TU-SITIO.netlify.app/adultos
+  Jóvenes  ($20.000):  https://TU-SITIO.netlify.app/jovenes
+La dirección raíz (https://TU-SITIO.netlify.app) NO muestra ningún precio:
+solo dice "usá el enlace que te compartieron". Cada invitado debe recibir el link que le corresponde.
+
+CÓMO DESPLEGAR EN NETLIFY
+  1. Descomprimí el zip. Debe quedar la carpeta "invitacion-eluney".
+  2. Entrá a https://app.netlify.com/drop
+  3. Arrastrá la carpeta "invitacion-eluney" (la carpeta entera, no el zip) a la zona de "Drop".
+  4. Netlify te da una dirección. En "Site configuration > Change site name" podés elegir
+     una más linda (ej: eluney15).
+  Para actualizar luego: "Deploys" > arrastrá de nuevo la carpeta.
+
+ESTRUCTURA
+  index.html            Página neutra (sin precios)
+  adultos/index.html    Invitación con valor $35.000
+  jovenes/index.html    Invitación con valor $20.000
+  css/styles.css        Estilos
+  js/script.js          Sobre, cuenta regresiva, carrusel, música, confirmación por WhatsApp
+  assets/img/           Antifaz y las 5 fotos del carrusel
+  assets/fonts/         Letra del nombre ("luney")
+  assets/audio/         Música de fondo
+  netlify.toml          Configuración de Netlify (caché y no indexar en buscadores)
+
+QUÉ CAMBIAR Y DÓNDE
+  - Precio:  adultos/index.html y jovenes/index.html -> buscar "Valor de la tarjeta" (debajo dice "Por persona").
+  - Alias:   en ambos index.html (15.eluney.cumple) y en js/script.js (botón "Copiar alias").
+  - Números de WhatsApp: js/script.js, arriba de todo (CONTACTOS: marcos, eluney).
+    Formato: 549 + código de área + número, sin 0 ni 15.
+  - Fecha límite / fecha del evento / cuenta regresiva: en los index.html y en js/script.js
+    (buscar 2027-01-15T22:30:00-03:00).
+  - Fotos: reemplazá los archivos de assets/img/ por otros con el MISMO nombre (formato vertical 4:5).
+  - Música: reemplazá assets/audio/musica.mp3 por otra con el mismo nombre.
+
+NOTAS
+  - Las tipografías Cinzel, Cormorant Garamond y Great Vibes se cargan desde Google Fonts (necesita internet).
+  - La música arranca al tocar el sello del sobre (los navegadores no permiten sonido automático antes de un toque).
+  - Las páginas tienen "noindex": no aparecen en Google.
+  - Para probar en tu compu sin subir nada, abrí adultos/index.html con doble clic.
