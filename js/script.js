@@ -55,8 +55,8 @@
     '&dates=20270116T013000Z/20270116T053000Z&details='+encodeURIComponent('¡Te espero para celebrar mis 15 años! Antifaz obligatorio.')+
     '&location='+encodeURIComponent('Rancho Toloza, Villa Quintero')+'&sf=true&output=xml';
 
-  // copiar alias de pago
-  $('#copyp').addEventListener('click',function(){var a='15.eluney.cumple';
+  // copiar alias de pago (solo existe en /adultos y /jovenes)
+  var cpb=$('#copyp');if(cpb)cpb.addEventListener('click',function(){var a='15.eluney.cumple';
     if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(a).then(function(){toast('Alias copiado')},function(){toast(a)})}else toast(a)});
   // regalos
   if(ALIAS){$('#regalos').hidden=false;$('#alias').textContent=ALIAS;
